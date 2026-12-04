@@ -231,6 +231,16 @@
   .eagle-list{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:10px}
   .eagle-list li{background:var(--green-soft);color:var(--green);font-weight:600;padding:7px 14px;border-radius:999px;font-size:.95rem}
   .eagle-list li span{color:var(--gold-text)}
+  .title-sm{font-family:"Source Serif 4",serif;color:var(--gold-text);font-weight:600;font-size:.98rem;margin:0 0 4px}
+  .cred-line{font-size:.95rem;color:var(--green);font-weight:600;margin:0 0 12px}
+  .edu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
+  .edu>div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:20px}
+  .edu .kind{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-text);font-weight:600;margin:0 0 6px}
+  .edu h3{font-size:1.05rem}
+  .edu p{font-size:.95rem;color:var(--muted);margin:0}
+  .edu a{color:var(--green);font-weight:600}
+  @media(max-width:900px){.edu{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.edu{grid-template-columns:1fr}}
   /* insights list */
   .post{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:28px;margin-top:24px}
   .post .meta{font-size:.9rem;color:var(--muted);margin-bottom:8px}
@@ -420,8 +430,10 @@
       <div class="photo"><img src="hiba-salih.jpg" alt="Hiba Salih, Founder and CEO of Athrini Global Consulting" width="640" height="749"></div>
       <div>
         <p class="eyebrow">07 · Founder</p>
-        <h2 id="fo-h" style="font-size:1.6rem">Hiba Salih, MD (MBBS Equiv.), MPH</h2>
-        <p class="muted">Founder &amp; CEO, Athrini Global Consulting. A public health strategist and community investment leader with more than 20 years of experience across the United States, the Middle East and Africa, connecting health systems, public institutions, funders and communities to practical solutions.</p>
+        <h2 id="fo-h" style="font-size:1.6rem">Hiba Salih, MD (MBBS equivalent), MPH</h2>
+        <p class="title-sm">Founder &amp; CEO | Strategic Advisor | Public Health &amp; Institutional Development Leader</p>
+        <p class="cred-line">Certificate in Leadership &amp; Innovation &mdash; MIT Professional Education</p>
+        <p class="muted">A public health strategist and institutional development leader with more than 20 years of experience across the United States, the Middle East and Africa, bringing strategic innovation and adaptive leadership to how health systems, public institutions, funders and communities solve complex challenges.</p>
         <a class="more" href="about.html#founder">Meet the founder &rarr;</a>
       </div>
       <div>
