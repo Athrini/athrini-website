@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Athrini Global Consulting | Strategy · Investment · Execution</title>
-<meta name="description" content="Athrini Global Consulting helps institutions design investment-ready initiatives, strengthen organizational capacity and translate complex challenges into measurable health, economic and social outcomes, with strategic advisory, grant writing and strategic proposal development, capital mobilization and implementation leadership.">
+<meta name="description" content="Athrini helps health systems and foundations design, fund and lead initiatives that improve community health and economic mobility, with strategic advisory, grant writing and strategic proposal development, capital mobilization and implementation leadership.">
 <link rel="canonical" href="https://athrini.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Athrini Global Consulting">
 <meta property="og:title" content="Athrini Global Consulting | Strategy · Investment · Execution">
-<meta property="og:description" content="Athrini Global Consulting helps institutions design investment-ready initiatives, strengthen organizational capacity and translate complex challenges into measurable health, economic and social outcomes, with strategic advisory, grant writing and strategic proposal development, capital mobilization and implementation leadership.">
+<meta property="og:description" content="Athrini helps health systems and foundations design, fund and lead initiatives that improve community health and economic mobility, with strategic advisory, grant writing and strategic proposal development, capital mobilization and implementation leadership.">
 <meta property="og:url" content="https://athrini.com/">
 <meta property="og:image" content="https://athrini.com/email/athrini-signature-logo.png">
 <meta name="twitter:card" content="summary">
@@ -179,6 +179,8 @@
   .tagline{font-family:"Source Serif 4",serif;font-style:italic;color:var(--gold-text);margin-top:22px}
   .page-hero{background:#fff;border-bottom:1px solid var(--line);padding:64px 0 52px}
   .page-hero .lead{font-size:1.2rem;color:var(--muted);max-width:66ch}
+  .contact .btn.gold{background:var(--gold-lt);border-color:var(--gold-lt);color:var(--green-dk) !important}
+  .contact .btn.gold:hover{background:#e6d496;border-color:#e6d496}
   .more{display:inline-block;margin-top:18px;font-weight:600;color:var(--green);text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:2px}
   /* hero motto card */
   .motto-card{background:var(--green);color:#fff;border-radius:12px;padding:32px;border-top:4px solid var(--gold);text-align:center}
@@ -250,6 +252,56 @@
   footer a{color:#dfeae3;text-decoration:none}
   footer a:hover{text-decoration:underline}
 </style>
+<style>
+  /* deep green hero */
+  .hero.deep{background:var(--green);color:#FBFAF6;border-bottom:0;padding:84px 0 88px}
+  .hero.deep .eyebrow{color:var(--gold-lt)}
+  .hero.deep h1{color:#FBFAF6;max-width:16ch}
+  .hero.deep .lead{color:#FBFAF6;font-size:1.25rem;max-width:44ch}
+  .hero.deep ul.promise{list-style:none;padding:0;margin:22px 0 0}
+  .hero.deep ul.promise li{position:relative;padding:8px 0 8px 30px;font-size:1.1rem;color:#FBFAF6;border-top:1px solid rgba(251,250,246,.14)}
+  .hero.deep ul.promise li:last-child{border-bottom:1px solid rgba(251,250,246,.14)}
+  .hero.deep ul.promise li::before{content:"";position:absolute;left:4px;top:17px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+  .hero.deep .btn{background:var(--gold-lt);color:var(--green-dk) !important;border-color:var(--gold-lt)}
+  .hero.deep .btn:hover{background:#e6d496;border-color:#e6d496}
+  .hero.deep .btn.ghost{background:transparent;color:#FBFAF6 !important;border:2px solid rgba(251,250,246,.7)}
+  .hero.deep .btn.ghost:hover{background:rgba(251,250,246,.1)}
+  .hero.deep .tagline{color:var(--gold-lt)}
+  .hero.deep .motto-card{background:var(--green-dk);border:1px solid rgba(178,149,57,.45);border-top:4px solid var(--gold)}
+  .motto-card .lotus{display:block;width:150px;height:auto;margin:0 auto 14px}
+  /* featured case */
+  .feature-case{padding:64px 0;border-bottom:1px solid var(--line)}
+  .fc-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+  .fc-grid p{font-size:1.08rem}
+  .fc-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .fc-stats div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:18px}
+  .fc-stats b{display:block;font-family:"Source Serif 4",serif;font-size:clamp(1.7rem,3.4vw,2.2rem);color:var(--green);line-height:1.05}
+  .fc-stats span{display:block;margin-top:6px;color:var(--ink);font-size:.98rem}
+  .attrib{font-size:.9rem;color:var(--muted);margin-top:16px;border-left:3px solid var(--gold);padding-left:12px}
+  .attrib a,.fine a{color:var(--green);font-weight:600}
+  @media(max-width:860px){.fc-grid{grid-template-columns:1fr;gap:28px}}
+  @media(max-width:420px){.fc-stats{grid-template-columns:1fr}}
+  /* proof + services on ivory */
+  .ivory{background:var(--bg)}
+  /* deep green engagement band */
+  .engage-deep{background:var(--green);color:#FBFAF6}
+  .engage-deep .eyebrow{color:var(--gold-lt)}
+  .engage-deep h2{color:#FBFAF6}
+  .engage-deep .intro{color:#e6eee8;max-width:62ch;font-size:1.08rem}
+  .engage-deep .pkg{background:var(--green-dk);border:1px solid rgba(251,250,246,.18);border-top:4px solid var(--gold)}
+  .engage-deep .pkg h3{color:#FBFAF6}
+  .engage-deep .pkg p{color:#e6eee8}
+  .engage-deep .pkg .step-label{color:var(--gold-lt)}
+  .engage-deep .pkg.featured{background:#FBFAF6;border-color:#FBFAF6;border-top:4px solid var(--gold)}
+  .engage-deep .pkg.featured h3{color:var(--green)}
+  .engage-deep .pkg.featured p{color:var(--ink)}
+  .engage-deep .pkg.featured .step-label{color:var(--gold-text)}
+  .engage-deep .more{color:#FBFAF6;border-bottom-color:var(--gold-lt)}
+  /* how we work */
+  .how-copy{max-width:72ch}
+  .how-copy p{font-size:1.08rem}
+  .how-copy p.first{font-size:1.18rem;color:var(--ink)}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -276,13 +328,17 @@
 <main id="main">
 
   <!-- 01 HERO -->
-  <div class="hero" id="top">
+  <div class="hero deep" id="top">
     <div class="wrap grid">
       <div>
         <p class="eyebrow">Strategy · Investment · Execution</p>
-        <h1>Aligning strategy, capital and partnerships for lasting impact.</h1>
-        <p class="lead">Athrini Global Consulting helps institutions design investment-ready initiatives, strengthen organizational capacity and translate complex challenges into measurable health, economic and social outcomes.</p>
-        <p class="muted">From strategic advisory to implementation leadership, we connect resources, expertise and partnerships to create sustainable value.</p>
+        <h1>Turn community investments into measurable results.</h1>
+        <p class="lead">Athrini helps health systems and foundations design, fund, and lead initiatives that improve community health and economic mobility.</p>
+        <ul class="promise">
+          <li>Build a plan ready for funding, with clear priorities and partner roles.</li>
+          <li>Set up programs for accountable delivery and grant reporting.</li>
+          <li>Show boards and funders what the investment achieved.</li>
+        </ul>
         <div class="cta">
           <a class="btn book-link" href="https://athrini.com/book">Schedule a Strategic Consultation</a>
           <a class="btn ghost" href="services.html">Explore our services</a>
@@ -290,6 +346,7 @@
         <p class="tagline">Framing Abundance. Creating Impact.</p>
       </div>
       <aside class="motto-card" aria-label="The meaning of Athrini">
+        <img class="lotus" src="assets/athrini-lotus-reversed.png" alt="" width="280" height="152">
         <span class="ar" lang="ar" dir="rtl">من الثراء إلى الإثراء إلى الأثر</span>
         <p class="en">FROM RICHNESS TO ENRICHMENT TO IMPACT</p>
         <ul>
@@ -301,24 +358,43 @@
     </div>
   </div>
 
-  <!-- 02 CREDENTIALS -->
-  <section aria-labelledby="cr-h" style="padding:56px 0">
+  <!-- 02 FEATURED CASE -->
+  <section class="feature-case ivory" aria-labelledby="fc-h">
+    <div class="wrap fc-grid">
+      <div>
+        <p class="eyebrow">Featured case study</p>
+        <h2 id="fc-h">Westside Wellness Collaborative</h2>
+        <p>Hiba designed the Westside Wellness Collaborative and led development of the proposal that secured $2.24 million from the CVS Health Foundation. The collaborative brought free clinical screenings, medically tailored meals, and fresh produce together in one place, built the capacity of three partner organizations, and established referral pathways between partners. Over three years of consistent implementation, it is designed to improve key health indicators, including BMI, blood pressure, A1C and emergency department (ED) visits, alongside healthier eating habits such as fresh produce consumption, cooking and food selection.</p>
+        <p>Hiba guided implementation so that, in its first eight months, the collaborative delivered 10,861 medically tailored meals and 22,721 pounds of produce. Among 121 surveyed participants, 89% reported eating more fruits and vegetables. The collaborative then expanded to serve 80 more seniors at an affordable senior housing community in Charlotte&rsquo;s Historic West End.</p>
+        <p class="attrib">These projects reflect the founder&rsquo;s professional experience in previous organizational roles. References to funders and partners describe their roles in those projects. <a href="#attribution">Read the full attribution</a>.</p>
+      </div>
+      <div class="fc-stats" aria-label="Westside Wellness Collaborative results">
+        <div><b>$2.24M</b><span>Secured from the CVS Health Foundation</span></div>
+        <div><b>10,861</b><span>Medically tailored meals in the first eight months</span></div>
+        <div><b>22,721 lbs</b><span>Of fresh produce delivered</span></div>
+        <div><b>89%</b><span>Of 121 surveyed participants ate more fruits and vegetables</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 PROOF -->
+  <section class="ivory" aria-labelledby="cr-h" style="padding:56px 0;border-bottom:1px solid var(--line)">
     <div class="wrap">
-      <p class="eyebrow">02 · Experience that informs our work</p>
+      <p class="eyebrow">Experience that informs our work</p>
       <h2 id="cr-h" style="font-size:clamp(1.4rem,2.6vw,1.8rem)">A founder-led advisory firm built on two decades of practice.</h2>
       <div class="cred-strip">
         <div><b>20+</b><span>Years of experience</span></div>
         <div><b>3</b><span>Continents</span></div>
-        <div><b>$5.3M*</b><span>Portfolio directed</span></div>
+        <div><b>$5.3M<a href="#attribution" aria-label="See attribution" style="color:inherit;text-decoration:none">*</a></b><span>Portfolio directed</span></div>
       </div>
-      <p class="fine">*Founder&rsquo;s prior professional experience as Senior Program Officer at LISC Charlotte. <a href="#experience">See selected case studies</a>.</p>
+      <p class="fine">*Directed as Senior Program Officer in the Charlotte office of a national community development financial institution (CDFI). <a href="#attribution">See attribution</a>.</p>
     </div>
   </section>
 
-  <!-- 03 CAPABILITIES -->
-  <section class="alt" id="services" aria-labelledby="sv-h">
+  <!-- 04 CAPABILITIES -->
+  <section class="ivory" id="services" aria-labelledby="sv-h">
     <div class="wrap">
-      <p class="eyebrow">03 · Core advisory capabilities</p>
+      <p class="eyebrow">Core advisory capabilities</p>
       <h2 id="sv-h">Where we create value.</h2>
       <div class="pillars">
         <div class="pillar"><p class="num">01</p><h3>Strategy &amp; Program Design</h3><p>Actionable strategies and program models for complex institutional challenges.</p></div>
@@ -331,17 +407,18 @@
     </div>
   </section>
 
-  <!-- 04 WAYS TO ENGAGE -->
-  <section id="engage" aria-labelledby="en-h">
+  <!-- 05 WAYS TO ENGAGE (deep green, featured Diagnostic) -->
+  <section class="engage-deep" id="engage" aria-labelledby="en-h">
     <div class="wrap">
-      <p class="eyebrow">04 · Ways to engage Athrini</p>
+      <p class="eyebrow">Ways to engage Athrini</p>
       <h2 id="en-h">Assess. Design. Lead.</h2>
+      <p class="intro">Start with the Athrini Strategic Opportunity Diagnostic, then design the solution and, where needed, bring in senior leadership to deliver it.</p>
       <div class="pkgs">
         <article class="pkg featured">
           <span class="badge">Featured engagement</span>
           <p class="step-label">01 · Assess</p>
           <h3>Athrini Strategic Opportunity Diagnostic</h3>
-          <p>A structured advisory engagement that identifies opportunities, assesses institutional readiness and establishes strategic priorities.</p>
+          <p>You&rsquo;ll receive a written roadmap with recommended priorities, potential partners, and practical next steps for funding or implementation. We agree on the scope and timeline together.</p>
           
         </article>
         <article class="pkg">
@@ -363,11 +440,16 @@
     </div>
   </section>
 
-  <!-- 05 APPROACH -->
+  <!-- 06 HOW WE WORK -->
   <section class="alt" id="approach" aria-labelledby="ap-h">
     <div class="wrap">
-      <p class="eyebrow">05 · Our approach</p>
-      <h2 id="ap-h">From strategic insight to sustainable institutional and community outcomes.</h2>
+      <p class="eyebrow">How we work</p>
+      <h2 id="ap-h">Understand the need. Then design the response.</h2>
+      <div class="how-copy">
+        <p class="first">My training as a physician shapes how I work. I start by listening and taking a careful history. What has changed? What have you already tried? What might be driving the challenge? Then I choose the tools that will help us answer those questions, whether that means reviewing data, talking with partners, or assessing what your team has the capacity to deliver.</p>
+        <p>Once we understand the need, we look at what&rsquo;s possible. If funding is in place, we decide how to put it to work, who needs to be involved, and how you&rsquo;ll measure progress. If funding is needed, we identify opportunities that fit and develop proposals and grant applications grounded in the evidence and what your team can deliver.</p>
+        <p>An approaching grant deadline may call for a focused assessment and a proposal. A longer planning horizon gives us time to test assumptions and bring partners into the process. We set the pace around the decision you need to make and the time you have.</p>
+      </div>
       <div class="steps">
         <div class="step"><div class="num">01</div><h3>Diagnose</h3><p>Understand the landscape, identify gaps and uncover opportunities.</p></div>
         <div class="step"><div class="num">02</div><h3>Design</h3><p>Develop actionable strategies, partnerships, budgets and measurable outcomes.</p></div>
@@ -377,30 +459,21 @@
     </div>
   </section>
 
-  <!-- 06 CASE STUDIES -->
+  <!-- 07 EXPERIENCE -->
   <section id="experience" aria-labelledby="ex-h">
     <div class="wrap">
-      <p class="eyebrow">06 · Selected professional case studies</p>
+      <p class="eyebrow">Selected professional case studies</p>
       <h2 id="ex-h">Experience that informs our work.</h2>
       <p class="note">Athrini is built on more than two decades of multidisciplinary professional experience. The following selected accomplishments reflect the founder&rsquo;s leadership contributions in previous organizational roles, demonstrating the expertise and implementation capabilities she brings to Athrini&rsquo;s engagements.</p>
       <div class="stats">
-        <div class="stat"><b>$5.3M</b><span class="what">Portfolio directed</span><span class="ctx">A multi-year portfolio of federal, corporate and philanthropic grants across 14 initiatives, directed as Senior Program Officer at LISC Charlotte.</span></div>
-        <div class="stat"><b>$3.74M</b><span class="what">New funding secured</span><span class="ctx">Secured by LISC Charlotte for initiatives she designed, including a $2.24M competitive philanthropic award for social drivers of health.</span></div>
+        <div class="stat"><b>$5.3M</b><span class="what">Portfolio directed</span><span class="ctx">A multi-year portfolio of federal, corporate and philanthropic grants across 14 initiatives, directed as Senior Program Officer in the Charlotte office of a national community development financial institution (CDFI).</span></div>
+        <div class="stat"><b>$3.74M</b><span class="what">New funding secured</span><span class="ctx">Secured for initiatives she designed, including a $2.24M competitive philanthropic award for social drivers of health.</span></div>
         <div class="stat"><b>Audit-ready</b><span class="what">Federal grant stewardship</span><span class="ctx">Strengthened federal grant administration through work planning, partner capacity building, monitoring, financial oversight and compliance documentation.</span></div>
-        <div class="stat"><b>$1.5M</b><span class="what">Federal home repair funding</span><span class="ctx">Designed the LISC Charlotte project awarded HUD funding for critical home repairs and energy-efficient upgrades, helping older homeowners age safely in place.</span></div>
-        <div class="stat"><b>Coaching</b><span class="what">Economic mobility capacity</span><span class="ctx">Built the capacity of workforce development agencies to integrate financial coaching into their services, with measurable outcomes.</span></div>
+        <div class="stat"><b>$1.5M</b><span class="what">Federal home repair funding</span><span class="ctx">Designed the project awarded HUD funding for critical home repairs and energy-efficient upgrades, helping older homeowners age safely in place.</span></div>
+        <div class="stat"><b>29</b><span class="what">Staff trained in financial coaching</span><span class="ctx">Co-developed the curriculum and co-facilitated four days of Financial Coaching for Prosperity training.</span></div>
         <div class="stat"><b>3,000+</b><span class="what">Residents reached</span><span class="ctx">Through five community-serving partners whose organizational capacity she helped build.</span></div>
       </div>
       <div class="cases">
-        <article class="case">
-          <p class="eyebrow">Case study</p>
-          <h3>Place-Based Population Health Strategy</h3>
-          <dl>
-            <dt>Challenge</dt><dd>Communities experiencing interconnected health, economic and social challenges require solutions that extend beyond traditional clinical care.</dd>
-            <dt>Founder&rsquo;s leadership contribution</dt><dd>During her tenure at LISC Charlotte, Hiba led the design of a cross-sector population health initiative integrating clinical care, healthy food access and community-based services. She developed the funding strategy and convened implementation partners.</dd>
-            <dt>Value demonstrated</dt><dd>Integrated program design, investment alignment and coordinated partnerships supporting measurable community health outcomes. The initiative secured $2.24 million in philanthropic funding for social drivers of health.</dd>
-          </dl>
-        </article>
         <article class="case">
           <p class="eyebrow">Case study</p>
           <h3>Federal Grant Stewardship &amp; Institutional Capacity</h3>
@@ -419,21 +492,33 @@
             <dt>Value demonstrated</dt><dd>Stronger organizational capacity to connect employment services with financial well-being, supported by performance measurement and accountable implementation.</dd>
           </dl>
         </article>
+        <article class="case">
+          <p class="eyebrow">Case study</p>
+          <h3>Financial Coaching for Prosperity</h3>
+          <dl>
+            <dt>Challenge</dt><dd>Community development staff need practical tools to help the residents they serve build financial stability.</dd>
+            <dt>Founder&rsquo;s leadership contribution</dt><dd>Hiba co-developed the curriculum and co-facilitated four days of financial coaching training for 29 staff.</dd>
+            <dt>Value demonstrated</dt><dd>Stronger frontline capacity to deliver financial coaching as part of community development and workforce services.</dd>
+          </dl>
+        </article>
       </div>
-      <p class="independence">Historical accomplishments presented on this website reflect the founder&rsquo;s professional experience in previous organizational roles. They demonstrate professional qualifications and leadership capabilities and do not represent contracts or awards made to Athrini Global Consulting LLC. References to previous employers, funders and partner organizations do not imply current affiliation, sponsorship or endorsement.</p>
+      <div id="attribution">
+        <p class="independence">These projects reflect the founder&rsquo;s professional experience in previous organizational roles. References to funders and partners describe their roles in those projects.</p>
+        <p class="independence">Historical accomplishments presented on this website reflect the founder&rsquo;s professional experience in previous organizational roles. They demonstrate professional qualifications and leadership capabilities and do not represent contracts or awards made to Athrini Global Consulting LLC. References to previous employers, funders and partner organizations do not imply current affiliation, sponsorship or endorsement.</p>
+      </div>
     </div>
   </section>
 
-  <!-- 07 FOUNDER & PHILOSOPHY -->
+  <!-- 08 FOUNDER & PHILOSOPHY -->
   <section class="alt" aria-labelledby="fo-h">
     <div class="wrap philo-split">
       <div class="photo"><img src="hiba-salih.jpg" alt="Hiba Salih, Founder and CEO of Athrini Global Consulting" width="640" height="749"></div>
       <div>
-        <p class="eyebrow">07 · Founder</p>
+        <p class="eyebrow">Founder</p>
         <h2 id="fo-h" style="font-size:1.6rem">Hiba Salih, MD (MBBS equivalent), MPH</h2>
         <p class="title-sm">Founder &amp; CEO | Strategic Advisor | Public Health &amp; Institutional Development Leader</p>
         <p class="cred-line">Certificate in Leadership &amp; Innovation &mdash; MIT Professional Education</p>
-        <p class="muted">A public health strategist and institutional development leader with more than 20 years of experience across the United States, the Middle East and Africa, bringing strategic innovation and adaptive leadership to how health systems, public institutions, funders and communities solve complex challenges.</p>
+        <p class="muted">Hiba trained as a physician (MBBS) and directed a $5.3 million portfolio across 14 initiatives as Senior Program Officer in the Charlotte office of a national community development financial institution (CDFI). Her work connects public health, community investment, and program delivery.</p>
         <a class="more" href="about.html#founder">Meet the founder &rarr;</a>
       </div>
       <div>
@@ -445,10 +530,10 @@
     </div>
   </section>
 
-  <!-- 08 INSIGHTS -->
+  <!-- 09 INSIGHTS -->
   <section class="pov" id="insights" aria-labelledby="pov-h">
     <div class="wrap">
-      <p class="eyebrow">08 · Athrini Insights</p>
+      <p class="eyebrow">Athrini Insights</p>
       <div class="grid">
         <blockquote id="pov-h">Economic mobility is a health intervention.</blockquote>
         <div>
