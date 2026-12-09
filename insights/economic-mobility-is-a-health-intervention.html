@@ -50,7 +50,7 @@
   footer{background:var(--green-dk);color:#b9cbbf;font-size:.9rem;padding:22px 24px;text-align:center}
   :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 </style>
-</head>
+<style>.art-frame{position:relative}.art-frame .sig-frame{position:absolute;top:-8px;right:0;width:clamp(128px,24vw,260px);height:auto;pointer-events:none}.art-frame>*:not(.sig-frame){position:relative}.art-frame>h1,.art-frame>.eyebrow,.art-frame>.kicker{max-width:calc(100% - clamp(128px,24vw,260px)*.5)}@media(max-width:620px){.art-frame{padding-top:118px !important}.art-frame .sig-frame{top:14px}.art-frame>h1,.art-frame>.eyebrow,.art-frame>.kicker{max-width:100%}}</style></head>
 <body>
 <header>
   <div class="bar">
@@ -63,7 +63,8 @@
   </div>
 </header>
 
-<article>
+<article class="art-frame">
+  <img class="sig-frame" src="../assets/athrini-signature-frame.png" srcset="../assets/athrini-signature-frame-640.png 640w, ../assets/athrini-signature-frame.png 1245w" sizes="(max-width:620px) 128px, 290px" width="1245" height="975" alt="" aria-hidden="true">
   <p class="eyebrow">Athrini Insights · Brief No. 1</p>
   <h1>Economic mobility is a health intervention.</h1>
   <p class="dek">Health is built long before a patient reaches a clinic. Institutions that treat financial stability, housing and opportunity as health strategy will get better outcomes for every dollar they invest.</p>
