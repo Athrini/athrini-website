@@ -252,6 +252,16 @@
   .post .meta{font-size:.9rem;color:var(--muted);margin-bottom:8px}
   .post h2{font-size:1.6rem}
   .post a.title{color:var(--green);text-decoration:none}
+  /* Athrini signature frame (approved artwork, Dec 2026): reusable top-right corner component */
+  .has-frame{position:relative;overflow:hidden}
+  .has-frame>.wrap{position:relative;z-index:1}
+  .sig-frame{position:absolute;top:16px;right:16px;width:var(--sf-w);height:auto;aspect-ratio:1245/975;pointer-events:none;user-select:none;z-index:0}
+  :root{--sf-w:clamp(150px,21vw,290px)}
+  .page-hero.has-frame{padding-top:calc(var(--sf-w)*.42 + 24px)}
+  .page-hero.has-frame .wrap>*{max-width:min(100%,calc(100% - var(--sf-w)*.55))}
+  .hero.deep.has-frame{padding-top:calc(var(--sf-w)*.42 + 40px)}
+  @media(max-width:620px){:root{--sf-w:128px}.page-hero.has-frame .wrap>*,.hero.deep.has-frame .wrap>*{max-width:100%}
+    .page-hero.has-frame,.hero.deep.has-frame{padding-top:calc(var(--sf-w)*.78 + 26px)}}
   footer nav{display:flex;gap:16px;flex-wrap:wrap}
   footer a{color:#dfeae3;text-decoration:none}
   footer a:hover{text-decoration:underline}
@@ -281,7 +291,8 @@
 </header>
 <main id="main">
 
-  <div class="page-hero">
+  <div class="page-hero has-frame">
+    <img class="sig-frame" src="assets/athrini-signature-frame.png" srcset="assets/athrini-signature-frame-640.png 640w, assets/athrini-signature-frame.png 1245w" sizes="(max-width:620px) 128px, 290px" width="1245" height="975" alt="" aria-hidden="true">
     <div class="wrap">
       <p class="eyebrow">Services</p>
       <h1>Aligning strategy, capital, partnerships and implementation.</h1>
