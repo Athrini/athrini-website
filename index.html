@@ -252,16 +252,19 @@
   .post .meta{font-size:.9rem;color:var(--muted);margin-bottom:8px}
   .post h2{font-size:1.6rem}
   .post a.title{color:var(--green);text-decoration:none}
-  /* Athrini signature frame (approved artwork, Dec 2026): reusable top-right corner component */
+  /* Athrini signature frame (approved artwork, Dec 2026): reusable component, top-right + bottom-left corners */
   .has-frame{position:relative;overflow:hidden}
   .has-frame>.wrap{position:relative;z-index:1}
-  .sig-frame{position:absolute;top:16px;right:16px;width:var(--sf-w);height:auto;aspect-ratio:1245/975;pointer-events:none;user-select:none;z-index:0}
+  .sig-frame{position:absolute;width:var(--sf-w);height:auto;aspect-ratio:1251/982;pointer-events:none;user-select:none;z-index:0}
+  .sig-frame.tr{top:16px;right:16px}
+  .sig-frame.bl{bottom:16px;left:16px}
   :root{--sf-w:clamp(150px,21vw,290px)}
-  .page-hero.has-frame{padding-top:calc(var(--sf-w)*.42 + 24px)}
+  .page-hero.has-frame{padding-top:calc(var(--sf-w)*.42 + 24px);padding-bottom:calc(var(--sf-w)*.42 + 24px)}
   .page-hero.has-frame .wrap>*{max-width:min(100%,calc(100% - var(--sf-w)*.55))}
-  .hero.deep.has-frame{padding-top:calc(var(--sf-w)*.42 + 40px)}
+  .hero.deep.has-frame{padding-top:calc(var(--sf-w)*.42 + 40px);padding-bottom:calc(var(--sf-w)*.42 + 40px)}
+  @media(min-width:621px){.has-frame>.wrap{padding-left:max(24px,calc(var(--sf-w)*.20 + 22px - max(0px,(100vw - 1120px)/2)));padding-right:max(24px,calc(var(--sf-w)*.08 + 22px - max(0px,(100vw - 1120px)/2)))}}
   @media(max-width:620px){:root{--sf-w:128px}.page-hero.has-frame .wrap>*,.hero.deep.has-frame .wrap>*{max-width:100%}
-    .page-hero.has-frame,.hero.deep.has-frame{padding-top:calc(var(--sf-w)*.78 + 26px)}}
+    .page-hero.has-frame,.hero.deep.has-frame{padding-top:calc(var(--sf-w)*.78 + 26px);padding-bottom:calc(var(--sf-w)*.78 + 26px)}}
   footer nav{display:flex;gap:16px;flex-wrap:wrap}
   footer a{color:#dfeae3;text-decoration:none}
   footer a:hover{text-decoration:underline}
@@ -343,7 +346,8 @@
 
   <!-- 01 HERO -->
   <div class="hero deep has-frame" id="top">
-    <img class="sig-frame" src="assets/athrini-signature-frame.png" srcset="assets/athrini-signature-frame-640.png 640w, assets/athrini-signature-frame.png 1245w" sizes="(max-width:620px) 128px, 290px" width="1245" height="975" alt="" aria-hidden="true">
+    <img class="sig-frame tr" src="assets/athrini-frame-tr.png" srcset="assets/athrini-frame-tr-640.png 640w, assets/athrini-frame-tr.png 1251w" sizes="(max-width:620px) 128px, 290px" width="1251" height="982" alt="" aria-hidden="true">
+    <img class="sig-frame bl" src="assets/athrini-frame-bl.png" srcset="assets/athrini-frame-bl-640.png 640w, assets/athrini-frame-bl.png 1251w" sizes="(max-width:620px) 128px, 290px" width="1251" height="982" alt="" aria-hidden="true">
     <div class="wrap grid">
       <div>
         <p class="eyebrow">Strategy · Investment · Execution</p>
